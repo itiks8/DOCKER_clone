@@ -1,0 +1,267 @@
+*{
+    margin:0px;
+    padding:0px;
+    box-sizing:border-box;
+}
+.main{
+    height:100vh;
+    width:100vw;
+    background-color: #ffffff
+}
+.nav{
+    height: 15%;
+    width: 100%;
+    background-color: rgb(255, 255, 255);
+}
+.nav .n1{
+    height:38%;
+    width:100%; 
+    display:flex;
+    flex-direction: row;
+    justify-content:end;
+    align-items:center;
+    color:rgba(255, 255, 255, 0.8);
+    gap: 0.5cm;
+    margin-right:40px;
+    font-family: roboto, Helvetica, Arial, sans-serif;
+    font-size: 19px;
+    font-weight: 400;
+    padding: 0px 28px;
+    cursor: pointer;
+    background: #00084D;
+}
+.n1 .space{
+    display:flex;
+    flex-direction: row;
+    height: 100%;
+    width: 90%;
+    align-items: center;
+    justify-content:end;
+    gap: 30px;
+    margin: 80px;
+}
+.nav .n2 {
+    display: flex;
+    flex-direction: row;
+    justify-content:space-evenly;
+    align-items: center;
+    gap: 30px;
+    font-size: 20px;
+    height:70%;
+    color: #000000;
+    padding: 0px 28px;
+    background: #ffffff;
+
+}
+.nav .n2 .logo{
+    display: flex;
+    flex-direction: row;
+   
+}
+.nav .n2 .fa-docker{
+    font-size: 40px;
+    color:rgb(5,5,71);
+    margin-left: 50px;
+    text-align: center;
+    padding: 5px;
+}
+.nav .n2 .docker{
+    font-weight: 800;
+    font-size: 32px;
+    text-align: center;
+    font-family:roboto, Helvetica, Arial, sans-serif;
+    color: rgb(5, 5, 71);
+    padding: 5px;
+   
+}
+
+.n2 .menu{
+    display: flex;
+    flex-direction: row;
+    justify-content:space-between;
+    color: rgb(0, 0, 0);
+    font-weight: 543;
+    text-decoration: none;
+    padding: 10px 20px;
+    gap:40px;
+    cursor: pointer;
+    font-family: roboto, Helvetica, Arial, sans-serif;
+    font-size: 20px;
+    margin-left:8%;
+}
+.n2 .menu .ai{
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+    align-items: center;
+}
+.menu .products{
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+    align-items: center;
+}
+.menu .developers{
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+    align-items: center;
+}
+.menu .company{
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+    align-items: center;
+}
+.n2 .menu .svg{
+    width: 20px;
+    height: 20px;
+    color : rgb(0, 0, 0);
+}
+.n2 .login{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    padding: 10px 80px;
+    color: rgb(0, 0, 0);
+    font-weight: 500;
+    
+}
+
+.n2 .login .searchbtn{
+    font-family: roboto, Helvetica, Arial, sans-serif;
+    font-size: 20px;
+    font-weight: lighter;
+    color: black;
+    padding: 1px;
+    margin:0px 0px 0px 40px;
+    padding: 6px 10px;
+}
+.login .button-group1 {
+  display: flex;
+  gap: 10px;
+  padding: 20px;
+  border-width: 2px;
+}
+
+.sign-in {
+  padding: 8px 20px;
+  border: 2px solid #000000;
+  background-color: white;
+  color: black;
+  border-radius: 8px;
+  border-color:rgb(138, 137, 137);
+  cursor: pointer;
+  font-family: roboto, Helvetica, Arial, sans-serif;
+  font-size: 20px;
+  font-weight: 600;
+  line-height: 24px;
+
+}
+
+.get-started {
+  padding: 10px 20px;
+  border: none;
+  background: #1D63ED;
+  color: white;
+  border-radius: 8px;
+  cursor: pointer;
+  font-family: roboto, Helvetica, Arial, sans-serif;
+  font-size: 20px;
+  font-weight: 600;
+  line-height: 24px;
+  padding: 8px;
+}
+.hero{
+    display: flex;
+    flex-direction:column;
+    text-align: center;
+    padding:80px 32px 0px;
+    font: 16px roboto, Helvetica, Arial, sans-serif;
+    line-height: 24px;
+    color: #000000;
+}
+.hero .df{
+      font-family: poppins, Helvetica, Arial, sans-serif;
+      font-size: 120px;
+      font-weight: 840;
+      line-height: 100px;
+      color: rgb(0, 0, 0);
+      padding-bottom: 40px;
+      margin-top: 50px;
+}
+.hero .df1{
+      font-family: roboto, Helvetica, Arial, sans-serif;
+      font-size: 30px;
+      font-weight: 400;
+      line-height: 31.2px;
+      color: rgb(80, 89, 104);
+      margin: 0px 0px 24px;
+}
+
+.hero .button-group2{
+    display: flex;
+    flex-direction: row;
+    
+    justify-content: center;
+    gap: 20px;
+    padding: 20px 0px;
+    margin-bottom:22px;
+    margin-top:2px;
+}
+.hero .button-group2 .download{
+     padding: 8px 16px;
+     background: #ffffff;
+     color: #000000;
+     border-color: rgb(146, 146, 146);
+     border-radius: 10px;
+     font: 22px  roboto, Helvetica, Arial, sans-serif;
+     font-weight: bold;
+     text-align: center;
+     height: 55.6px;
+} 
+.hero .button-group2 .learn{
+     padding: 8px 16px;
+     background: #1D63ED;
+     color: #ffffff;
+     font: 22px  roboto, Helvetica, Arial, sans-serif;
+     font-weight:bold;
+     border-radius: 10px;
+     border-color: #1D63ED;
+     text-align: center;
+     height: 55.6px;
+}
+.hero .hero-image{
+    justify-content: center;
+    border-image: 5px;
+    text-align: center;
+    margin-left:6%;
+    margin-right:6%;
+}
+
+.page .heading{
+    display: flex;
+    flex-direction:column ;
+    text-align: center;
+    justify-content: center;
+}
+.page .logoimage{
+    justify-content: center;
+    text-align: center;
+    padding: 50px 20px;
+    width: 180px;
+    height: 68px;
+    line-height: 1.5;
+}
+
+.page .line{
+      font-family: poppins, Helvetica, Arial, sans-serif;
+      font-size: 80px;
+      font-weight: 700;
+      line-height: 80px;
+      color: rgb(0, 0, 0);
+      justify-content: center;
+      text-align: center;
+}
